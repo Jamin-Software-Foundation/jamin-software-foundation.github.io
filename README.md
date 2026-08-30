@@ -1,2 +1,1 @@
-# jamin-software-foundation.github.io
-Public website for Jamin Software Foundation
+Welcome to Jamin Software Foundation
