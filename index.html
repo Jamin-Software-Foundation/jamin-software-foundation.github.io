@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jamin — Web Audio Live Music Arranger</title>
+  <title>Jamin — Browser Music Arranger</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
     <div class="container nav">
-      <a href="#" class="brand">🎹 Jamin <span>by Jamin Software Foundation</span></a>
+      <a href="#" class="brand">🎹 Jamin <span>Live Arranger</span></a>
       <nav class="nav-links">
-        <a href="#how">How it works</a>
-        <a href="#compare">Compare</a>
-        <a href="#features">Features</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://github.io" class="btn btn-primary">Launch App</a>
+        <a href="#how">Workflow</a>
+        <a href="#gallery">Screens</a>
+        <a href="#features">Capabilities</a>
+        <a href="#faq">Questions</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch color theme">☀️</button>
+        <a href="https://github.io" class="btn btn-primary">Open App</a>
       </nav>
     </div>
   </header>
@@ -24,27 +24,26 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="badge">Web Audio Live Music Arranger · Free &amp; Open Source</div>
-        <h1>Your MIDI keyboard or guitar. A complete live arranger in your browser.</h1>
-        <p>Play live with Ketron-compatible <code>.KST</code> audio and MIDI accompaniment, dual SoundFont voices, guitar strum sequencing, and peer-to-peer band sessions—with zero installation.</p>
+        <div class="badge">Free &amp; Open-Source Browser Instrument</div>
+        <h1>Turn your MIDI keyboard or guitar into a stage arranger.</h1>
+        <p>Perform live with Ketron-style accompaniment, dual SoundFont voices, strum sequencing, and online band rooms—right inside your web browser.</p>
         <div class="hero-actions">
-          <a href="https://github.io" class="btn btn-primary">Launch Jamin Live →</a>
-          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-outline">Quick Start Guide</a>
+          <a href="https://github.io" class="btn btn-primary">Start Playing Now →</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-outline">View Source</a>
         </div>
         <div class="trust-strip">
-          <span>100% Free &amp; Open Source</span>
-          <span>Zero Install</span>
-          <span>Offline PWA Ready</span>
-          <span>Desktop &amp; Mobile</span>
+          <span>Zero Downloads</span>
+          <span>Offline Ready</span>
+          <span>Cross-Platform</span>
         </div>
         <div class="preview-frame">
           <div class="window-bar">
             <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-            <span class="url-pill">https://github.io</span>
+            <span class="url-pill">jamin-software-foundation.github.io/jamin</span>
           </div>
           <div id="hero-media" class="screenshot-box">
-            <strong>Console Preview</strong>
-            <p>Add <code>assets/jamin-console.png</code> to display your live screenshot here.</p>
+            <strong>Live Console Preview</strong>
+            <p>Place <code>assets/jamin-console.png</code> in your repository to render the main screenshot.</p>
           </div>
         </div>
       </div>
@@ -52,28 +51,36 @@
 
     <section id="how">
       <div class="container">
-        <div class="section-head"><h2>Play chords. Hear a whole band.</h2><p>Runs natively in modern browsers using Web Audio and Web MIDI.</p></div>
+        <div class="section-head"><h2>Play chords and trigger a full backing band.</h2><p>Powered directly by Web Audio and Web MIDI in modern browsers.</p></div>
         <div id="steps-grid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-head"><h2>Explore the workspace.</h2><p>Switch views below to inspect the console, mixer, style editor, and stage tools.</p></div>
+        <div id="gallery-tabs" class="tab-bar"></div>
+        <div id="gallery-view" class="preview-frame"></div>
       </div>
     </section>
 
     <section id="compare">
       <div class="container">
-        <div class="section-head"><h2>The arranger workflow without hardware lock-in.</h2><p>See how Jamin compares to hardware keyboards and desktop-only software.</p></div>
+        <div class="section-head"><h2>Stage accompaniment without proprietary hardware.</h2><p>Compare browser-based arranging against dedicated keyboards and desktop software.</p></div>
         <div class="table-wrap"><table id="compare-table"></table></div>
       </div>
     </section>
 
     <section id="features">
       <div class="container">
-        <div class="section-head"><h2>Everything for a live set in one tab.</h2><p>Isolated Web Audio stems, real-time chord adaptation, and stage tools.</p></div>
+        <div class="section-head"><h2>Built for live performance.</h2><p>Real-time chord tracking, isolated audio stems, and collaborative tools.</p></div>
         <div id="features-grid" class="grid-3"></div>
       </div>
     </section>
 
     <section id="faq">
       <div class="container">
-        <div class="section-head"><h2>Frequently asked questions</h2></div>
+        <div class="section-head"><h2>Common questions</h2></div>
         <div id="faq-list" class="faq-list"></div>
       </div>
     </section>
@@ -81,9 +88,9 @@
     <section>
       <div class="container">
         <div class="cta-box">
-          <h2>Ready to try it with your gear?</h2>
-          <p>Open the Jamin console right now—no account, no trial timer, and no downloads required.</p>
-          <a href="https://github.io" class="btn btn-primary">Open Jamin Arranger →</a>
+          <h2>Plug in your controller and play.</h2>
+          <p>Launch the console in one click with no sign-up or installation.</p>
+          <a href="https://github.io" class="btn btn-primary">Launch Console →</a>
         </div>
       </div>
     </section>
@@ -94,16 +101,16 @@
       <div class="footer-row">
         <strong>Jamin Software Foundation</strong>
         <div class="footer-links">
-          <a href="https://github.io">Live App</a>
-          <a href="https://github.com">Repository</a>
-          <a href="https://github.com">Support</a>
+          <a href="https://github.io">Web App</a>
+          <a href="https://github.com">GitHub</a>
         </div>
       </div>
-      <p class="disclaimer">Ketron is a trademark of Ketron S.r.l. Jamin is an independent open-source project and is not affiliated with or endorsed by Ketron. Users are responsible for holding rights to imported styles and SoundFonts.</p>
+      <p class="disclaimer">Ketron is a trademark of Ketron S.r.l. Jamin is an independent project and is not endorsed by Ketron. Ensure you hold usage rights for any imported files.</p>
     </div>
   </footer>
 
   <script src="content.js"></script>
+  <script src="gallery.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
