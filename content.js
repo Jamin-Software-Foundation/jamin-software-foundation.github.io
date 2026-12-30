@@ -1,5 +1,5 @@
 window.JAMIN_CONTENT = {
-  screenshot: "assets/jamin-console.png", // Automatically shows image if file exists
+  screenshot: "assets/jamin-main.png", // Automatically shows image if file exists
 
   steps: [
     { num: "1", title: "Open in your browser", text: "Launch Jamin over HTTPS or localhost and press OFF/ON to initialize Web Audio and local IndexedDB storage." },

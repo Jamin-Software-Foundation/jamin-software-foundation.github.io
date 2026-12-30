@@ -1,6 +1,6 @@
 (function () {
   const tabs = [
-    { id: "console", label: "Main Console", img: "assets/jamin-console.png", caption: "Style variations ARRA–ARRD, fills, breaks, chord detection, and dual SoundFont voice controls." },
+    { id: "console", label: "Main Console", img: "assets/jamin-console.png", caption: "Style variations ARRA–ARRD, fills, breaks, chord detection, Webaudio Module support (WAM) and dual SoundFont voice controls." },
     { id: "mixer", label: "Mixer & FX", img: "assets/jamin-mixer.png", caption: "Isolated Drums, Bass, Chord, Voice 1, Voice 2, and Master sliders with insertion FX and GS EQ." },
     { id: "editor", label: "Style Editor", img: "assets/jamin-editor.png", caption: "Swap LiveDrum parts, audition tempo-compatible RealBass/RealChord variations, and save custom styles." },
     { id: "band", label: "Band & MoQ", img: "assets/jamin-band.png", caption: "Peer-to-peer WebRTC band rooms with role assignment and Media over QUIC live audience broadcasting." },
